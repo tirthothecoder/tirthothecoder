@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm **Tirtha** (@tirthothecoder)
+# 👋 Hey there! I'm **Tirtho** (@tirthothecoder)
 
 Welcome to my GitHub profile! I'm a passionate developer exploring web development, frontend technologies, and full-stack solutions.
 
