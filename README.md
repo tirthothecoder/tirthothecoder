@@ -80,5 +80,9 @@ I believe in writing clean, maintainable code and building projects that matter.
 *Currently exploring advanced JavaScript patterns, responsive design, and full-stack development practices.*
 
 ---
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tirthothecoder&style=flat-square&color=dc143c&base=316" alt="All Views"/>
+</p>
+---
 ⭐ **Thanks for visiting!** Don't forget to star a project if you find it interesting! ⭐
+
